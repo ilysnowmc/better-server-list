@@ -13,12 +13,13 @@ instead of a plain vanilla server list this mod adds thing such as:
 Versions: FABRIC 1.19.4-1.21.11 26.1-26.3
 
 Requirements: Fabric API, Fabric Loader, Mod Menu is optional but you can also access the settings from there
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/90abc0da-2347-4833-8d07-9c258e9d69e2" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b46681c4-3e59-4a20-a2ba-da0d6f805e88" />
-<img width="1915" height="1079" alt="image" src="https://github.com/user-attachments/assets/1e482ba1-27c8-4a9b-8d07-082df02ea21d" />
-<img width="1919" height="1077" alt="image" src="https://github.com/user-attachments/assets/d0700e5e-4c5f-4e94-a935-7d7b3a74efa4" />
-<img width="509" height="204" alt="image" src="https://github.com/user-attachments/assets/4a7e2101-afcb-4a7d-adc2-01bcbcc5646f" />
-<img width="932" height="361" alt="image" src="https://github.com/user-attachments/assets/f8db7b15-c57f-480c-a0ca-b5962ed4c218" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/89752743-5eb1-42bb-b8f9-ffa5fc0ea078" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/578d05f4-8a0d-4236-876f-228b841e83b3" />
+<img width="1915" height="1079" alt="image" src="https://github.com/user-attachments/assets/b9b51f87-c943-4d75-b51a-0c5d56cfcc55" />
+<img width="1919" height="1077" alt="image" src="https://github.com/user-attachments/assets/72274102-ebea-4217-b8f9-48251dab7924" />
+<img width="509" height="204" alt="image" src="https://github.com/user-attachments/assets/147c9ae8-a0e8-400c-be56-4997a9f78a45" />
+<img width="932" height="361" alt="image" src="https://github.com/user-attachments/assets/dc9fc9f5-735b-40c3-9d37-c54c792ddda0" />
+
 
 ## to add a new server you right click instead of creating a server with a button!
 
