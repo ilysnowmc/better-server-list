@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "betterserverlist",
+	"version": "${version}",
+	"name": "Better Server List",
+	"description": "A Fabric mod that completely improves the vanilla minecraft server list and adds multiple columns, scaling, search, etc.",
+	"authors": [
+		"ilysnow",
+		"BrummetjeBaas"
+	],
+	"license": "MIT",
+	"icon": "assets/betterserverlist/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"nl.ilysnow.betterserverlist.BetterServerList"
+		],
+		"modmenu": [
+			"nl.ilysnow.betterserverlist.compat.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"betterserverlist.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

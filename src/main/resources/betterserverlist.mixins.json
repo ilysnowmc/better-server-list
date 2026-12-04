@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "nl.ilysnow.betterserverlist.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"MinecraftClientMixin",
+		"MultiplayerScreenAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
